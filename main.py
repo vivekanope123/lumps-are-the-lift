@@ -2,7 +2,7 @@
 import os
 from pathlib import Path
 
-ENTRY = "Mix 250g flour, 1 tbsp baking powder, 2 tbsp sugar, 300ml buttermilk, 2 eggs, 40g butter, ½ tsp salt; rest 10 min, ladle medium-low till bubbles pop and hold, flip once — leave lumps, they're lift."
+ENTRY = "Mix 250g flour, 1 tbsp baking powder, 2 tbsp sugar, 300ml buttermilk, 2 eggs, 40g melted butter, ½ tsp salt; rest 10 min, ladle medium-low till bubbles pop, hold, flip once — lumps are lift."
 
 def main():
     out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
