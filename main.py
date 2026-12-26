@@ -1,4 +1,4 @@
-"""Pancake one-liner, 200 gate, ratio/leavening/rest/heat/bubble/trick. Stdlib only; writes entry.txt."""
+"""Pancake one-liner, 200 gate: ratio, leavening, rest, heat, bubbles, trick. Stdlib only; writes entry.txt."""
 import os
 from pathlib import Path
 
